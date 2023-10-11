@@ -8,6 +8,8 @@ I will add research papers in future
 
 [Multi-view 3D Object Reconstruction](https://arxiv.org/pdf/1604.00449v1.pdf). ([code](https://github.com/chrischoy/3D-R2N2))
 
+[MonoSLAM](https://drive.google.com/file/d/1FhoVwg6qeuN_mB2m3wM5CqGaUsQ5FJQE/view?usp=drive_link)
+
 ## Additional Resources
 
 [Lecture Slide for Visual Odometry](https://www.cs.toronto.edu/~urtasun/courses/CSC2541/03_odometry.pdf)
