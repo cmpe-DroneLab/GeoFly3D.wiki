@@ -1,4 +1,4 @@
-### Glossary
+ ### Glossary
 * **GCP (Ground Control Point):** It is a known location used to help drones, satellites, and other devices to make sure maps and photos are accurate by providing a reference point for positioning. 
 # Requirements
 ## 1. Functional Requirements
