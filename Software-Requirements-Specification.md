@@ -11,7 +11,7 @@
        
    * 1.1.2 Mid-Flight User Requirements
        * 1.1.2.1 Users shall be able to monitor real-time data from each drone, including location, battery status, and progress in the mission.
-       * 1.1.2.2 Users shall be able to pause, resume, or cancel a mission in progress.
+       * ?1.1.2.2 Users shall be able to pause, resume, or cancel a mission in progress.
        * 1.1.2.3 Users shall receive notifications in case of unexpected events, like weather changes or technical issues.
    * 1.1.3 Post-Flight User Requirements
        * 1.1.3.1 Users shall be able to have access to all flown routes.
@@ -33,7 +33,7 @@
        * ?1.2.2.2 The system/platform shall re-route/cancel in case of obstacles or changing weather conditions.
        * ??1.2.2.3 The system/platform shall maintain constant communication with the drones and provide redundancy for loss of signal or connectivity.
    * 1.2.3 Post-Flight System Requirements
-       * 1.2.3.1 System/Platform shall save all flown routes.
+       * 1.2.3.1 The system/platform shall save all flown routes.
        * 1.2.3.2 The system/platform shall generate and store a 3D terrain map from the collected images.
        * ?1.2.3.3 The system/platform shall provide a user-friendly interface for users to access mission data, such as 3D maps, images, and flight logs.
        * ???1.2.3.4 The system/platform shall perform automatic data backup to prevent data loss.
