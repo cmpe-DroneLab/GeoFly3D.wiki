@@ -6,13 +6,16 @@
 ### 1.1 User Requirements
    * 1.1.1 Pre-Flight User Requirements
        * 1.1.1.1 Users shall be able to determine the area to be scanned from a GPS map.
-       * 1.1.1.2 Users shall be able to register multiple different drones to the system.
-       * 1.1.1.3 Users shall be able to have planned route after selecting area.
+       * 1.1.1.2 Users shall be able to determine resolution of scanning.
+       * 1.1.1.3 Users shall be able to register multiple different drones to the system.
+       * 1.1.1.4 Users shall be able to register the number of spare batteries of the drone they enter.
+       * 1.1.1.5 Users shall be able to have planned route after selecting area.
        
    * 1.1.2 Mid-Flight User Requirements
        * 1.1.2.1 Users shall be able to monitor real-time data from each drone, including location, battery status, and progress in the mission.
        * ?1.1.2.2 Users shall be able to pause, resume, or cancel a mission in progress.
        * 1.1.2.3 Users shall receive notifications in case of unexpected events, like weather changes or technical issues.
+       * 1.1.2.4 Users shall be able to view the routes and positions of the drones in the map.
    * 1.1.3 Post-Flight User Requirements
        * 1.1.3.1 Users shall be able to have access to all flown routes.
        * 1.1.3.2 Users shall be able to access and analyze the 3D terrain map generated from the collected images.
@@ -32,6 +35,7 @@
        * 1.2.2.1 The system/platform shall continuously track the real-time location and status of each drone.
        * ?1.2.2.2 The system/platform shall re-route/cancel in case of obstacles or changing weather conditions.
        * ??1.2.2.3 The system/platform shall maintain constant communication with the drones and provide redundancy for loss of signal or connectivity.
+       * 1.2.2.4 The system/platform shall ensure that the drones automatically return to replace the battery and continue where they left off.
    * 1.2.3 Post-Flight System Requirements
        * 1.2.3.1 The system/platform shall save all flown routes.
        * 1.2.3.2 The system/platform shall generate and store a 3D terrain map from the collected images.
