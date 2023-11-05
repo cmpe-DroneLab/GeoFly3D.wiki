@@ -26,10 +26,11 @@
    * 1.2.1 Pre-Flight System Requirements
        * 1.2.1.1 The system/platform shall restrict the area selection based on the estimated operation times of drones.
        * 1.2.1.2 The system/platform shall navigate the drones autonomously.
-       * 1.2.1.3 The system/platform shall optimize the route creation to reduce battery consumption.
+       * 1.2.1.3 The system/platform shall optimize the route calculation to reduce battery consumption.
        * 1.2.1.4 The system/platform shall provide a user-friendly interface for area selection.
        * ?1.2.1.5 The system/platform shall integrate with GPS services to provide accurate location information.
        * ?1.2.1.6 The system/platform shall perform pre-flight safety checks such as assessing weather conditions, and drone health/battery status.
+       * 1.2.1.7 The system/platform shall take into consideration of resolution choice of user during route calculation
        
    * 1.2.2 Mid-Flight System Requirements
        * 1.2.2.1 The system/platform shall continuously track the real-time location and status of each drone.
@@ -40,9 +41,10 @@ connectivity.
        * 1.2.2.5 The system/platform shall ensure that the drones automatically return to replace the battery and continue where they left off.
    * 1.2.3 Post-Flight System Requirements
        * 1.2.3.1 The system/platform shall save all flown routes.
-       * 1.2.3.2 The system/platform shall generate and store a 3D terrain map from the collected images.
-       * ?1.2.3.3 The system/platform shall provide a user-friendly interface for users to access mission data, such as 3D maps, images, and flight logs.
-       * ???1.2.3.4 The system/platform shall perform automatic data backup to prevent data loss.
+       * 1.2.3.2 The system/platform shall generate and store a 3D terrain map from the collected images in geotif format.
+       * 1.2.3.3 
+       * ?1.2.3.4 The system/platform shall provide a user-friendly interface for users to access mission data, such as 3D maps, images, and flight logs.
+       * ???1.2.3.5 The system/platform shall perform automatic data backup to prevent data loss.
 
 
 
