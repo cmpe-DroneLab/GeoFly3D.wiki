@@ -34,8 +34,10 @@
    * 1.2.2 Mid-Flight System Requirements
        * 1.2.2.1 The system/platform shall continuously track the real-time location and status of each drone.
        * ?1.2.2.2 The system/platform shall re-route/cancel in case of obstacles or changing weather conditions.
-       * ??1.2.2.3 The system/platform shall maintain constant communication with the drones and provide redundancy for loss of signal or connectivity.
-       * 1.2.2.4 The system/platform shall ensure that the drones automatically return to replace the battery and continue where they left off.
+       * ??1.2.2.3 The system/platform shall maintain constant communication with the drones and provide redundancy for loss of signal or 
+connectivity.
+       * 1.2.2.4 The system/platform shall have protocols like connection loss with drone.
+       * 1.2.2.5 The system/platform shall ensure that the drones automatically return to replace the battery and continue where they left off.
    * 1.2.3 Post-Flight System Requirements
        * 1.2.3.1 The system/platform shall save all flown routes.
        * 1.2.3.2 The system/platform shall generate and store a 3D terrain map from the collected images.
