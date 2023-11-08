@@ -40,9 +40,8 @@
    * 1.2.3 Post-Flight System Requirements
        * 1.2.3.1 The system/platform shall save all flown routes.
        * 1.2.3.2 The system/platform shall generate and store a 3D terrain map from the collected images in geotif format.
-       * 1.2.3.3 
-       * ?1.2.3.4 The system/platform shall provide a user-friendly interface for users to access mission data, such as 3D maps, images, and flight logs.
-       * ???1.2.3.5 The system/platform shall perform automatic data backup to prevent data loss.
+       * ?1.2.3.3 The system/platform shall provide a user-friendly interface for users to access mission data, such as 3D maps, images, and flight logs.
+       * ???1.2.3.4 The system/platform shall perform automatic data backup to prevent data loss.
 
 
 
