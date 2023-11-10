@@ -10,6 +10,7 @@
        * 1.1.1.3 Users shall be able to register multiple different compatible drone models to the system.
        * 1.1.1.4 Users shall be able to register the number of spare batteries of the drone they enter.
        * 1.1.1.5 Users shall be able to have planned route after selecting area.
+       * 1.1.1.6 Users shall be able to see estimated scanning time.
        
    * 1.1.2 Mid-Flight User Requirements
        * 1.1.2.1 Users shall be able to monitor real-time data from each drone, including location, battery status, and progress in the mission.
