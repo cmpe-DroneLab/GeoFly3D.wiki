@@ -11,6 +11,7 @@
        * 1.1.1.3 Users shall be able to register multiple different compatible drone models to the system.
        * 1.1.1.4 Users shall be able to register the number of spare batteries of the drone they enter.
        * 1.1.1.5 Users shall be able to have planned route after selecting area.
+       * 1.1.1.6 Users shall be able to view and select from paused flights.
        
        
    * 1.1.2 Mid-Flight User Requirements
@@ -18,12 +19,15 @@
        * ?1.1.2.2 Users shall be able to pause, resume, or cancel a mission in progress.
        * 1.1.2.3 Users shall receive notifications in case of unexpected events, like weather changes or technical issues.
        * 1.1.2.4 Users shall be able to view the routes and positions of the drones in the map.
+
    * 1.1.3 Post-Flight User Requirements
        * 1.1.3.1 Users shall be able to have access to all flown routes.
        * 1.1.3.2 Users shall be able to access and analyze the 3D terrain map generated from the collected images.
        * 1.1.3.3 Users shall be able to access raw images for further analysis.
-       * 1.1.3.4 Users shall receive a mission report that includes mission duration, battery consumption, and any anomalies encountered during the mission.
-
+       * 1.1.3.4 Users shall receive a mission report that includes mission duration, battery consumption, and any anomalies encountered 
+during the mission.
+       * 1.1.3.5 Users shall be able to select point from map and see drone camera image from that point.
+       
 ### 1.2 System Requirements
    * 1.2.1 Pre-Flight System Requirements
        * 1.2.1.1 The system/platform shall restrict the area selection based on the estimated operation times of drones.
