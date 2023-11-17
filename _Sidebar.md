@@ -12,10 +12,10 @@
 <details>
 <summary>:date: Meeting Notes</summary>
 
-* [Weekly Meeting 1](https://github.com/cmpe-DroneLab/GeoFly3D/wiki/Weekly-Meeting-1)
-* [Weekly Meeting 2](https://github.com/cmpe-DroneLab/GeoFly3D/wiki/Weekly-Meeting-2)
-* [Weekly Meeting 3](https://github.com/cmpe-DroneLab/GeoFly3D/wiki/Weekly-Meeting-3)
-* [Weekly Meeting 4](https://github.com/cmpe-DroneLab/GeoFly3D/wiki/Weekly-Meeting-4)
-* [Weekly Meeting 5](https://github.com/cmpe-DroneLab/GeoFly3D/wiki/Weekly-Meeting-5)
+* [Weekly Meeting 1 | 13.10.2023](https://github.com/cmpe-DroneLab/GeoFly3D/wiki/Weekly-Meeting-1)
+* [Weekly Meeting 2 | 20.10.2023](https://github.com/cmpe-DroneLab/GeoFly3D/wiki/Weekly-Meeting-2)
+* [Weekly Meeting 3 | 27.10.2023](https://github.com/cmpe-DroneLab/GeoFly3D/wiki/Weekly-Meeting-3)
+* [Weekly Meeting 4 | 10.11.2023](https://github.com/cmpe-DroneLab/GeoFly3D/wiki/Weekly-Meeting-4)
+* [Weekly Meeting 5 | 17.11.2023](https://github.com/cmpe-DroneLab/GeoFly3D/wiki/Weekly-Meeting-5)
 
 </details>
