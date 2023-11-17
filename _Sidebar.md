@@ -9,7 +9,7 @@
 🖊️ [Use Case Diagram](https://github.com/bounswe/bounswe2023group2/wiki/Use-Cases)
 
 <details>
-<summary>:date: Meetings</summary>
+<summary>:date: Meeting Notes</summary>
 
 * [Weekly Meeting 1](https://github.com/cmpe-DroneLab/GeoFly3D/wiki/Weekly-Meeting-1)
 * [Weekly Meeting 2](https://github.com/cmpe-DroneLab/GeoFly3D/wiki/Weekly-Meeting-2)
