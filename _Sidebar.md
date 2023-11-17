@@ -8,6 +8,8 @@
 
 🖊️ [Use Case Diagram]()
 
+🔍 [Research Papers](https://github.com/cmpe-DroneLab/GeoFly3D/wiki/Papers)
+
 <details>
 <summary>:date: Meeting Notes</summary>
 
