@@ -41,19 +41,3 @@ After the scanning mission is completed, Prof. Ararbulur accesses the 3D terrain
 Prof. Ararbulur stores the analyzed data within the system, documenting his findings for further research and academic publications. He uses the system's features to organize and catalog the information he has gathered.
  
 In this scenario, Prof. Sarp Ararbulur successfully utilizes the GeoFly 3D to achieve his research goal, contributing valuable insights to the field of earthquake studies and furthering scientific understanding of seismic events in Kahramanmaraş.
-
-# MOCKUPS
-
-## Pre-Flight
-
-![Ekran Resmi 2023-11-09 23 14 40](https://github.com/cmpe-DroneLab/GeoFly3D/assets/12631296/b78e739b-d26e-4d73-8668-fe5720443c76)
-
-![Ekran Resmi 2023-11-09 23 14 51](https://github.com/cmpe-DroneLab/GeoFly3D/assets/12631296/c7043ece-818f-4ea7-a3af-cc61b7489f7f)
-
-## Mid-Flight
-
-![Ekran Resmi 2023-11-09 23 15 17](https://github.com/cmpe-DroneLab/GeoFly3D/assets/12631296/a99b19b8-af08-403a-9a6f-a54113aaac7b)
-
-## Post-Flight
-
-![Ekran Resmi 2023-11-09 23 15 26](https://github.com/cmpe-DroneLab/GeoFly3D/assets/12631296/83903676-60ee-4d56-83e8-d1fd74527975)
