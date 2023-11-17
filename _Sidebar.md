@@ -1,0 +1,20 @@
+# GeoFly-3D
+
+📝 [Requirements](https://github.com/cmpe-DroneLab/GeoFly3D/wiki/Software-Requirements-Specification)
+
+👤 [User Scenarios](https://github.com/cmpe-DroneLab/GeoFly3D/wiki/User-Scenarios)
+
+🖥️ [Mockups](https://github.com/cmpe-DroneLab/GeoFly3D/wiki/Mockups)
+
+🖊️ [Use Case Diagram](https://github.com/bounswe/bounswe2023group2/wiki/Use-Cases)
+
+<details>
+<summary>:date: Meetings</summary>
+
+* [Weekly Meeting 1](https://github.com/cmpe-DroneLab/GeoFly3D/wiki/Weekly-Meeting-1)
+* [Weekly Meeting 2](https://github.com/cmpe-DroneLab/GeoFly3D/wiki/Weekly-Meeting-2)
+* [Weekly Meeting 3](https://github.com/cmpe-DroneLab/GeoFly3D/wiki/Weekly-Meeting-3)
+* [Weekly Meeting 4](https://github.com/cmpe-DroneLab/GeoFly3D/wiki/Weekly-Meeting-4)
+* [Weekly Meeting 5](https://github.com/cmpe-DroneLab/GeoFly3D/wiki/Weekly-Meeting-5)
+
+</details>
