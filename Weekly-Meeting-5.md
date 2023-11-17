@@ -15,11 +15,12 @@
 
 ## Agenda
 
-1. 
-2. 
+1. Talk about project progress
+2. Things to ask about midterm progress report
 
 ## Meeting Notes 
 
-* 
-* 
-* 
+* The current status of the project was discussed.
+* It was decided to make the first flight until the next meeting.
+* Research will be conducted on reference objects and they will be concretized.
+* Information was exchanged about the Midterm Progress Report.
