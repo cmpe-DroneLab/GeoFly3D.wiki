@@ -6,7 +6,7 @@
 
 🖥️ [Mockups](https://github.com/cmpe-DroneLab/GeoFly3D/wiki/Mockups)
 
-🖊️ [Use Case Diagram](https://github.com/bounswe/bounswe2023group2/wiki/Use-Cases)
+🖊️ [Use Case Diagram]()
 
 <details>
 <summary>:date: Meeting Notes</summary>
