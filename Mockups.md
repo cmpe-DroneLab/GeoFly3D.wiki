@@ -2,14 +2,14 @@
 
 ## Pre-Flight
 
-![Ekran Resmi 2023-11-09 23 14 40](https://github.com/cmpe-DroneLab/GeoFly3D/assets/12631296/b78e739b-d26e-4d73-8668-fe5720443c76)
+![Pre-Flight 2023-11-19 01 21 50](https://github.com/cmpe-DroneLab/GeoFly3D/assets/12631296/3ba62499-8acd-4f34-bb45-486ec26aa136)
 
-![Ekran Resmi 2023-11-09 23 14 51](https://github.com/cmpe-DroneLab/GeoFly3D/assets/12631296/c7043ece-818f-4ea7-a3af-cc61b7489f7f)
+![Pre-Flight 2023-11-19 01 21 59](https://github.com/cmpe-DroneLab/GeoFly3D/assets/12631296/88e439ce-8479-4143-9428-ae5d8838f35d)
 
 ## Mid-Flight
 
-![Ekran Resmi 2023-11-09 23 15 17](https://github.com/cmpe-DroneLab/GeoFly3D/assets/12631296/a99b19b8-af08-403a-9a6f-a54113aaac7b)
+![Mid-Flight 2023-11-19 01 22 10](https://github.com/cmpe-DroneLab/GeoFly3D/assets/12631296/12d8967f-9adc-4789-830a-fded4c2577f4)
 
 ## Post-Flight
 
-![Ekran Resmi 2023-11-09 23 15 26](https://github.com/cmpe-DroneLab/GeoFly3D/assets/12631296/83903676-60ee-4d56-83e8-d1fd74527975)
+![Post-Flight 2023-11-19 01 22 20](https://github.com/cmpe-DroneLab/GeoFly3D/assets/12631296/f413a793-29ab-4a8e-8d41-e88ad2d5e4eb)
