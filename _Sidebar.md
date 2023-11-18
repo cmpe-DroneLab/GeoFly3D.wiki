@@ -5,7 +5,7 @@
 
 🖥️ [Mockups](https://github.com/cmpe-DroneLab/GeoFly3D/wiki/Mockups)
 
-🖊️ [Use Case Diagram]()
+🖊️ [Use Case Diagram](https://github.com/cmpe-DroneLab/GeoFly3D/wiki/Use-Case-Diagram)
 
 🔍 [Research Papers](https://github.com/cmpe-DroneLab/GeoFly3D/wiki/Papers)
 
