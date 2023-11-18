@@ -9,7 +9,7 @@
 ## Attendees
 - [x] Hüseyin Birkan Yılmaz (Advisor)
 - [x] Ahmed Bera Pay
-- [ ] Ali Nasra
+- [x] Ali Nasra
 - [x] Halil İbrahim Gürbüz
 - [x] Ömer Şahin Albayram
 
