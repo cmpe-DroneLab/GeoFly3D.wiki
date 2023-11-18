@@ -11,12 +11,12 @@
    * 1.1 Pre-Flight User Requirements
        * 1.1.1 Users shall be able to determine the area to be scanned from a third-party map.
        * 1.1.2 Users shall be able to determine the resolution of scanning.
-       * 1.1.2.b Users shall be able to see estimated mission time.
-       * 1.1.3 Users shall be able to register multiple different compatible drone models to the system.
-       * 1.1.4 Users shall be able to register the number of spare batteries of the drone they enter.
-       * 1.1.5 Users shall be able to have a planned route after selecting an area.
-       * 1.1.6 Users shall be able to view previous missions.
-       * 1.1.7 Users shall be able to select and resume a paused mission.
+       * 1.1.3 Users shall be able to see estimated mission time.
+       * 1.1.4 Users shall be able to register multiple different compatible drone models to the system.
+       * 1.1.5 Users shall be able to register the number of spare batteries of the drone they enter.
+       * 1.1.6 Users shall be able to have a planned route after selecting an area.
+       * 1.1.7 Users shall be able to view previous missions.
+       * 1.1.8 Users shall be able to select and resume a paused mission.
        
    * 1.2 Mid-Flight User Requirements
        * 1.2.1 Users shall be able to monitor real-time data from each drone, including location, battery status, and progress in the mission.
