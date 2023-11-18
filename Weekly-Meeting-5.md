@@ -9,7 +9,7 @@
 ## Attendees
 - [x] Hüseyin Birkan Yılmaz (Advisor)
 - [ ] Ahmed Bera Pay
-- [ ] Ali Nasra
+- [ ] Ali Nasra (Authorized absence for CMPE 344 lab duty)
 - [x] Halil İbrahim Gürbüz
 - [x] Ömer Şahin Albayram
 
