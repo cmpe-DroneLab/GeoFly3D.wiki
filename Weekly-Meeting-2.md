@@ -11,7 +11,7 @@
 - [x] Ali Özgün Konca (Guest)
 - [x] Semih Ergintav (Guest)
 - [x] Ahmed Bera Pay
-- [ ] Ali Nasra
+- [ ] Ali Nasra (Authorized absence for CMPE 344 lab duty)
 - [x] Halil İbrahim Gürbüz
 - [x] Ömer Şahin Albayram
 
