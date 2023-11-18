@@ -1,5 +1,6 @@
  ### Glossary
 * **GCP (Ground Control Point):** It is a known location used to help drones, satellites, and other devices make sure maps and photos are accurate by providing a reference point for positioning. 
+* **Mission:** Jobs assigned to drones in the form of autonomously scanning regions and mapping them.
 * **Mission Operations:**
     * **Pause Mission:** Temporarily suspending a current mission and storing the mission data for later potential use.
     * **Resume Mission:** Resuming a suspended mission by returning to the last position reached before suspension and proceeding with the previously planned route.
