@@ -9,7 +9,7 @@
 
 ## Goal:
 
-Prof. Sarp Ararbulur's goal is to obtain and analyze 3D maps of the earthquake-affected areas in Kahramanmaraş using drones. He aims to utilize the 3D System which is autonomous drone scanning system to gather detailed and accurate data for his earthquake research studies.
+Prof. Sarp Ararbulur's goal is to obtain and analyze 3D maps of the earthquake-affected areas in Kahramanmaraş using drones. He aims to utilize the GeoFly-3D System which is autonomous drone scanning system to gather detailed and accurate data for his earthquake research studies.
 
 ## Preconditions:
 
