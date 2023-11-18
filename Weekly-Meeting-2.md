@@ -11,6 +11,7 @@
 - [x] Ali Özgün Konca (Guest)
 - [x] Semih Ergintav (Guest)
 - [x] Ahmed Bera Pay
+- [ ] Ali Nasra
 - [x] Halil İbrahim Gürbüz
 - [x] Ömer Şahin Albayram
 
