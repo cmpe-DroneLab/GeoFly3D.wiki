@@ -36,4 +36,5 @@ Using the system interface, Prof. Ararbulur monitors the drones' locations, batt
 
 After the scanning mission is completed, Prof. Ararbulur accesses the 3D terrain maps generated from the collected images. He meticulously analyzes the geological changes, fault lines, and other relevant data to draw insightful conclusions about the earthquake's impact on the region.
  
+
 In this scenario, Prof. Sarp Ararbulur successfully utilizes the GeoFly 3D to achieve his research goal, contributing valuable insights to the field of earthquake studies and furthering scientific understanding of seismic events in Kahramanmaraş.
