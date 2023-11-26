@@ -21,7 +21,14 @@
 
 ## Meeting Notes 
 
-* 
-* 
-* 
-* 
+* Discussed the Midprogress Report. Here are some comments on the mock-ups and the requirements:
+    * It would be more effective to display the drone's status, including its connection status.
+    * The system can suggest the estimated battery requirements based on the determined area.
+    * Instead of starting the mission immediately after determining the scanning area, it would be better to save and start it at any later time.
+* Discussed the research paper and the methodologies employed, assessing their relevance to our project.
+* A test flight with the drone should be conducted this week.
+* Remote access to the lab computer for simulations needs to be addressed.
+
+
+
+
