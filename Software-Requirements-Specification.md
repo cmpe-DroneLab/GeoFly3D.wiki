@@ -18,6 +18,7 @@
        * 1.1.7 Users shall be able to view previous missions.
        * 1.1.8 Users shall be able to select and resume a paused mission.
        * 1.1.9 Users shall be able to view drones' status (e.g. connection status).
+       * 1.1.10 Users shall be able to save the mission and start any time later.
 
    * 1.2 Mid-Flight User Requirements
        * 1.2.1 Users shall be able to monitor real-time data from each drone, including location, battery status, and progress in the mission.
