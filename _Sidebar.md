@@ -18,5 +18,7 @@
 * [Weekly Meeting 4 | 10.11.2023](https://github.com/cmpe-DroneLab/GeoFly3D/wiki/Weekly-Meeting-4)
 * [Weekly Meeting 5 | 17.11.2023](https://github.com/cmpe-DroneLab/GeoFly3D/wiki/Weekly-Meeting-5)
 * [Weekly Meeting 6 | 24.11.2023](https://github.com/cmpe-DroneLab/GeoFly3D/wiki/Weekly-Meeting-6)
+* [Weekly Meeting 7 | 24.11.2023](https://github.com/cmpe-DroneLab/GeoFly3D/wiki/Weekly-Meeting-7)
+* [Weekly Meeting 8 | 24.11.2023](https://github.com/cmpe-DroneLab/GeoFly3D/wiki/Weekly-Meeting-8)
 
 </details>
