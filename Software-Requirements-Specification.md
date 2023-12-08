@@ -14,18 +14,20 @@
        * 1.1.3 Users shall be able to see the estimated mission time.
        * 1.1.4 Users shall be able to register multiple different compatible drone models to the system.
        * 1.1.5 Users shall be able to register the number of spare batteries of the drone they enter.
-       * 1.1.6 Users shall be able to have a planned route after selecting an area.
-       * 1.1.7 Users shall be able to view previous missions.
-       * 1.1.8 Users shall be able to select and resume a paused mission.
-       * 1.1.9 Users shall be able to view drones' status (e.g. connection status).
-       * 1.1.10 Users shall be able to save the mission and start any time later.
+       * 1.1.6 Users shall be able to see the estimated maximum flight time based on the current battery status and registered spare batteries.
+       * 1.1.7 Users shall be able to have a planned route after selecting an area.
+       * 1.1.8 Users shall be able to view previous missions.
+       * 1.1.9 Users shall be able to select and resume a paused mission.
+       * 1.1.10 Users shall be able to view drones' status (e.g. connection status).
+       * 1.1.11 Users shall be able to save the mission and start any time later.
 
    * 1.2 Mid-Flight User Requirements
        * 1.2.1 Users shall be able to monitor real-time data from each drone, including location, battery status, and progress in the mission.
-       * 1.2.2 Users shall be able to pause a mission in progress.
-       * 1.2.3 Users shall be able to receive notifications in case of unexpected events or technical issues.
-       * 1.2.4 Users shall be able to view the routes and positions of the drones on the map.
-       * 1.2.5 Users shall be able to access live footage provided by drone cameras.
+       * 1.2.2 Users shall be able to see the elapsed mission time and the remaining time during a mission
+       * 1.2.3 Users shall be able to pause a mission in progress.
+       * 1.2.4 Users shall be able to receive notifications in case of unexpected events or technical issues.
+       * 1.2.5 Users shall be able to view the routes and positions of the drones on the map.
+       * 1.2.6 Users shall be able to access live footage provided by drone cameras.
 
    * 1.3 Post-Flight User Requirements
        * 1.3.1 Users shall be able to have access to all missions.
