@@ -2,7 +2,7 @@
 
 🗓️ 08/12/2023 <br />
 
-🕖 14.00 - 15.00  <br />
+🕖 14.00 - 14.30  <br />
 
 📍 Google Meet <br />
 
@@ -17,9 +17,9 @@
 
 1. Our progress in controlling drone with anafi ros
 2. Discussing about the final report
-3. 
 
 ## Meeting Notes 
 
-* 
-* 
+* Taking off and landing the drone outdoors
+* Practicing with Olympe and ROS
+* Analyzing images come from the drone
