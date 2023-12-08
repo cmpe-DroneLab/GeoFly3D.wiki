@@ -23,7 +23,7 @@
 
    * 1.2 Mid-Flight User Requirements
        * 1.2.1 Users shall be able to monitor real-time data from each drone, including location, battery status, and progress in the mission.
-       * 1.2.2 Users shall be able to see the elapsed mission time and the remaining time during a mission
+       * 1.2.2 Users shall be able to see the elapsed mission time and the estimated remaining time during a mission
        * 1.2.3 Users shall be able to pause a mission in progress.
        * 1.2.4 Users shall be able to receive notifications in case of unexpected events or technical issues.
        * 1.2.5 Users shall be able to view the routes and positions of the drones on the map.
