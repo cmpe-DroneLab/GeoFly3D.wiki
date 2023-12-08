@@ -7,11 +7,11 @@
 📍 Google Meet <br />
 
 ## Attendees
-- [ ] Hüseyin Birkan Yılmaz (Advisor)
-- [ ] Ahmed Bera Pay
-- [ ] Ali Nasra
-- [ ] Halil İbrahim Gürbüz
-- [ ] Ömer Şahin Albayram
+- [x] Hüseyin Birkan Yılmaz (Advisor)
+- [x] Ahmed Bera Pay
+- [x] Ali Nasra
+- [x] Halil İbrahim Gürbüz
+- [x] Ömer Şahin Albayram
 
 ## Agenda
 
