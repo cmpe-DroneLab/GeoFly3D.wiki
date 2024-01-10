@@ -22,11 +22,11 @@ Prof. Sarp Ararbulur, an exprienced earthquake researcher, is deeply committed t
 
 ## Making Pre-Flight Preperations:
 
-Prof. Ararbulur goes to the research area and registers his drones and spare batteries into the system. He customizes the scanning resolution to ensure high-quality data capture for his detailed geological analysis. He defines a specific area in Kahramanmaraş on the map interface, focusing on regions most impacted by the earthquake. 
+Before going into the research field, Prof. Ararbulur creates a new mission in the pre-flight planning screen of the application. He defines a specific area in Kahramanmaraş on the map interface, focusing on regions most impacted by the earthquake. He customizes the scanning resolution to ensure high-quality data capture for his detailed geological analysis. He registers the drones and spare batteries required for the mission into the system. Finally, he saves the mission pending the expedition to the research field. 
 
 ## Launching the Drones:
 
-Prof. Ararbulur launches his drones, which are integrated with the system. The drones take off and begin scanning the designated area autonomously, capturing real-time data and images to generate 3D map.
+Prof. Ararbulur opens the saved mission in the research field and starts the mission. The drones take off and begin scanning the designated area autonomously, capturing real-time data and images to generate a 3D map.
 
 ## Monitoring the Mission:
 
