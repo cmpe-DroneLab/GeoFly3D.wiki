@@ -9,6 +9,8 @@
 
 ⌛ [Sequence Diagrams](https://github.com/cmpe-DroneLab/GeoFly3D/wiki/Sequence-Diagrams)
 
+📖 [Class Diagrams](https://github.com/cmpe-DroneLab/GeoFly3D/wiki/Class-Diagrams)
+
 🔍 [Research Papers](https://github.com/cmpe-DroneLab/GeoFly3D/wiki/Papers)
 
 <details>
