@@ -7,6 +7,8 @@
 
 🖊️ [Use Case Diagram](https://github.com/cmpe-DroneLab/GeoFly3D/wiki/Use-Case-Diagram)
 
+⌛ [Sequence Diagrams](https://github.com/cmpe-DroneLab/GeoFly3D/wiki/Sequence-Diagrams)
+
 🔍 [Research Papers](https://github.com/cmpe-DroneLab/GeoFly3D/wiki/Papers)
 
 <details>
