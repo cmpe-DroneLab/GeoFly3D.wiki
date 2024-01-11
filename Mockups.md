@@ -1,5 +1,7 @@
 # MOCKUPS
 
+[Figma Design Link](https://www.figma.com/file/qVIj7RawiYtTjKgQs8p5k6/GeoFly-3D?type=design&node-id=0%3A1&mode=design&t=lPwib8zOE6ueW1Yd-1)
+
 ## Pre-Flight
 
 <img alt="Mockup-Pre-Flight-1" src="https://github.com/cmpe-DroneLab/GeoFly3D/assets/12631296/4064a47f-b67d-47ce-8d90-56f0f633b44e">
