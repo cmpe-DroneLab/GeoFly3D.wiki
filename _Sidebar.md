@@ -11,6 +11,8 @@
 
 📖 [Class Diagrams](https://github.com/cmpe-DroneLab/GeoFly3D/wiki/Class-Diagrams)
 
+📜 [ER Diagrams](https://github.com/cmpe-DroneLab/GeoFly3D/wiki/ER-Diagrams)
+
 🔍 [Research Papers](https://github.com/cmpe-DroneLab/GeoFly3D/wiki/Papers)
 
 <details>
