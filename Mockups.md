@@ -4,17 +4,17 @@
 
 ## Pre-Flight
 
-<img alt="Mockup-Pre-Flight-1" src="https://github.com/cmpe-DroneLab/GeoFly3D/assets/12631296/4064a47f-b67d-47ce-8d90-56f0f633b44e">
+![Mockup-Pre-Flight-1](https://github.com/cmpe-DroneLab/GeoFly3D/assets/12631296/5e1cfb32-1517-44d5-b26b-67f695bfe473)
 
-<img alt="Mockup-Pre-Flight-2" src="https://github.com/cmpe-DroneLab/GeoFly3D/assets/12631296/b826ba19-482d-4d4c-b400-5af28ddaba8a">
+![Mockup-Pre-Flight-2](https://github.com/cmpe-DroneLab/GeoFly3D/assets/12631296/1c017c65-b9d5-4102-a630-66429bfb046e)
 
-<img alt="Mockup-Pre-Flight-3" src="https://github.com/cmpe-DroneLab/GeoFly3D/assets/12631296/26b16b41-5ba0-4bf6-97f8-f93ce668a298">
+![Mockup-Pre-Flight-3](https://github.com/cmpe-DroneLab/GeoFly3D/assets/12631296/e9c318af-8e29-437c-8e1d-1afd18847a35)
 
 ## Mid-Flight
 
-<img alt="Mockup-Mid-Flight-1" src="https://github.com/cmpe-DroneLab/GeoFly3D/assets/12631296/c6bec4f0-d3b9-4dbe-886c-1f7abba93d64">
-
+![Mockup-Mid-Flight-1](https://github.com/cmpe-DroneLab/GeoFly3D/assets/12631296/0f0aed0b-18dd-401e-a183-4d0c8d063a42)
 
 ## Post-Flight
 
-![Post-Flight 2023-11-19 01 22 20](https://github.com/cmpe-DroneLab/GeoFly3D/assets/12631296/f413a793-29ab-4a8e-8d41-e88ad2d5e4eb)
+![Mockup-Post-Flight-1](https://github.com/cmpe-DroneLab/GeoFly3D/assets/12631296/ea1f98df-eb94-4285-adb9-494773f191fd)
+
