@@ -1,3 +1,4 @@
+"""
 import olympe
 import os
 from olympe.messages.ardrone3.Piloting import TakeOff, moveBy, Landing
@@ -31,3 +32,4 @@ def test_moveby2():
 
 if __name__ == "__main__":
     test_moveby2()
+"""
